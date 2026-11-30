@@ -21,6 +21,6 @@ export const footerData = {
     { ariaLabel: 'LinkedIn', icon: 'tabler:brand-linkedin', href: linkedin },
   ],
   footNote: `
-    Nezar Boujida · Data Scientist
+    Nezar Boujida · AI Engineer
   `,
 };
