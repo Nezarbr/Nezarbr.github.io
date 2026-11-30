@@ -7,7 +7,7 @@ import Steps from '~/components/widgets/Steps.astro';
 import BlogLatestPosts from '~/components/widgets/BlogLatestPosts.astro';
 
 const metadata = {
-  title: 'Nezar Boujida | Data Scientist',
+  title: 'Nezar Boujida | AI Engineer',
   ignoreTitleTemplate: true,
 };
 
@@ -18,7 +18,7 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
 <Layout metadata={metadata}>
   <Hero
     id="about"
-    tagline="Data Scientist · Machine Learning, Statistics & NLP"
+    tagline="AI Engineer · LLMs, NLP & Evaluation"
     actions={[
       { variant: 'primary', text: 'Projects', href: '#projects' },
       { text: 'GitHub', href: github, target: '_blank', icon: 'tabler:brand-github' },
@@ -29,14 +29,14 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
 
     <Fragment slot="subtitle">
       <span class="block mb-4">
-        I’m Nezar, a data scientist based in Paris and available remotely, with an engineering degree in Applied
+        I’m Nezar, an AI Engineer based in Paris and available remotely, with an engineering degree in Applied
         Mathematics and Computer Science from Polytech Sorbonne.
       </span>
       <span class="block mb-4">
-        I work across luxury &amp; fashion analytics, healthcare and logistics, building classification, forecasting,
-        recommendation and fraud-detection models, as well as NLP and LLM systems, from exploration to production. What
-        interests me most is evaluation: knowing how well a model really performs before anyone relies on it, and having
-        the statistics to back it up.
+        I build production LLM systems: agentic prompt optimisation, LLM-as-judge evaluation, retrieval for RAG and
+        multimodal models, on around 100,000 documents a day for fashion, luxury and beauty brands. What interests me
+        most is evaluation: knowing how well a model really performs before anyone relies on it, and having the
+        statistics to back it up.
       </span>
       <span class="block">
         In my free time, I enjoy long-distance running, traveling, and discovering new places, always on the lookout for
@@ -53,16 +53,9 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
     defaultIcon="tabler:point"
     items={[
       {
-        title: 'XGBoost for Ultra-Imbalanced Fraud Detection',
+        title: 'Deployed Retrieval System for RAG on Natural Questions',
         description:
-          'Ranks 587,299 anonymized card transactions by fraud risk for a manual review queue, at 0.24% fraud prevalence. Temporal, geographic and K-means currency risk-bucket features; surfaces fraud 167x better than chance (Average Precision 0.672 against a 0.0040 prevalence baseline) on a chronologically held-out December.',
-        icon: 'tabler:shield-search',
-        callToAction: { text: 'Read the post', href: '/blog/fraud-detection-xgboost-imbalanced-data/' },
-      },
-      {
-        title: 'NQ Answer Retrieval',
-        description:
-          "A retrieve-then-rerank system for open-domain questions from Google's Natural Questions. On 5,712 held-out questions it puts a correct answer in the top 10 passages 91% of the time, up from 77%.",
+          'A deployed retrieve-then-rerank system over 2M distinct Wikipedia passages: hybrid dense (Contriever) + BM25 retrieval and a fine-tuned MiniLM cross-encoder. On 5,712 held-out questions it puts a correct answer in the top 10 passages 91% of the time, up from 77%, with every stage measured. Shipped as a Dockerised FastAPI app with GitHub Actions CI/CD and a gate that checks the deployed pipeline reproduces the evaluated one.',
         icon: 'tabler:file-search',
         callToAction: { text: 'Project page', href: '/projects/nq-open-rag/' },
       },
@@ -71,6 +64,13 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
         description:
           'Built for the Faculty of Medicine and Pharmacy (CHU Ibn Sina), Rabat. OCT macular scans are denoised, then a self-hosted Qwen2-VL-72B extracts 8 biomarkers and a GPT-4o layer turns them into a diagnostic synthesis, treatment plan and anatomo-visual prognosis. Validated against two expert ophthalmologists on 100 annotated eyes, reaching 91.7% weighted F1 on biomarker detection and 87% overall agreement with expert reading. The two biomarkers the model under-identified were deliberately left editable by the clinician rather than auto-applied. A study prototype, not a deployed clinical tool.',
         icon: 'tabler:eye',
+      },
+      {
+        title: 'XGBoost for Ultra-Imbalanced Fraud Detection',
+        description:
+          'Ranks 587,299 anonymized card transactions by fraud risk for a manual review queue, at 0.24% fraud prevalence. Temporal, geographic and K-means currency risk-bucket features; surfaces fraud 167x better than chance (Average Precision 0.672 against a 0.0040 prevalence baseline) on a chronologically held-out December.',
+        icon: 'tabler:shield-search',
+        callToAction: { text: 'Read the post', href: '/blog/fraud-detection-xgboost-imbalanced-data/' },
       },
       {
         title: "Derivation of Cochran's Formula for Sample Size Determination",
@@ -86,12 +86,6 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
         icon: 'tabler:car',
         callToAction: { text: 'Read the post', href: '/blog/nyc-ride-hailing-analysis/' },
       },
-      {
-        title: 'Traffic Modeling and Forecasting Using Sensor Data in Paris',
-        description:
-          'Analyzed traffic patterns from 3,500 sensors in Paris to identify congestion trends and relationships between vehicle flow and road occupancy, with plans to build forecasting models and account for geographical dependencies.',
-        icon: 'tabler:traffic-lights',
-      },
     ]}
   />
 
@@ -100,11 +94,11 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
     title="Experience"
     items={[
       {
-        title: `<a href="https://www.launchmetrics.com/fr" target="_blank" rel="noopener" class="hover:underline">Launchmetrics</a> <br /> <span class="font-normal">Data Scientist, June 2024 - Present</span>`,
+        title: `<a href="https://www.launchmetrics.com/fr" target="_blank" rel="noopener" class="hover:underline">Launchmetrics</a> <br /> <span class="font-normal">AI Engineer, June 2024 - Present</span>`,
         icon: 'tabler:briefcase',
       },
       {
-        title: `<a href="https://fmp.um5.ac.ma/" target="_blank" rel="noopener" class="hover:underline">Faculty of Medicine and Pharmacy (CHU Ibn Sina), Rabat</a> <br /> <span class="font-normal">Freelance Data Scientist (part-time), June 2024 - March 2025</span>`,
+        title: `<a href="https://fmp.um5.ac.ma/" target="_blank" rel="noopener" class="hover:underline">Faculty of Medicine and Pharmacy (CHU Ibn Sina), Rabat</a> <br /> <span class="font-normal">Freelance AI Engineer (part-time), June 2024 - March 2025</span>`,
         icon: 'tabler:briefcase',
       },
       {
@@ -126,9 +120,15 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
     defaultIcon="tabler:point"
     items={[
       {
+        title: 'NLP and LLMs',
+        description:
+          'LLM evaluation, LLM-as-judge, AI agents, prompt optimisation, RAG, hybrid search (BM25 + dense, FAISS), cross-encoder reranking, fine-tuning, multimodal LLMs (VLMs), multilingual NLP, text classification, OpenAI API, open-weight LLMs, vLLM, Hugging Face Transformers, LangChain',
+        icon: 'tabler:message-chatbot',
+      },
+      {
         title: 'Machine Learning',
         description:
-          'Classification, regression, clustering (k-means), time-series forecasting, recommender systems, fraud detection and risk scoring, imbalanced learning, deep learning, computer vision, scikit-learn, XGBoost, PyTorch',
+          'Classification, regression, clustering, recommender systems, embeddings, deep learning, scikit-learn, XGBoost, PyTorch',
         icon: 'tabler:brain',
       },
       {
@@ -143,19 +143,8 @@ const linkedin = 'https://www.linkedin.com/in/nezar-boujida/';
         icon: 'tabler:database',
       },
       {
-        title: 'NLP and LLMs',
-        description:
-          'Text classification, LLM evaluation, LLM-as-judge, prompt optimisation, LLM agents, RAG, embeddings and vector search, Hugging Face Transformers, LangChain',
-        icon: 'tabler:message-chatbot',
-      },
-      {
-        title: 'Data Visualization and BI',
-        description: 'Tableau, Apache Superset, Metabase, Plotly, Dash, Seaborn, Matplotlib, Folium',
-        icon: 'tabler:chart-dots',
-      },
-      {
         title: 'MLOps and Tools',
-        description: 'MLflow, Git, Docker, CI/CD with GitHub Actions, AWS',
+        description: 'MLflow, Docker, FastAPI, Git, CI/CD with GitHub Actions, AWS',
         icon: 'tabler:tools',
       },
       {
