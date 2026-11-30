@@ -9,9 +9,9 @@ site:
 # Default SEO metadata
 metadata:
   title:
-    default: Nezar Boujida | Data Scientist
+    default: Nezar Boujida | AI Engineer
     template: '%s — Nezar Boujida'
-  description: 'Data Scientist · Machine Learning, Statistics & NLP'
+  description: 'AI Engineer · LLMs, NLP & Evaluation'
   robots:
     index: true
     follow: true
