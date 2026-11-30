@@ -1,6 +1,6 @@
 # nezarbr.github.io
 
-Portfolio of Nezar Boujida, Data Scientist: https://nezarbr.github.io
+Portfolio of Nezar Boujida, AI Engineer: https://nezarbr.github.io
 
 Built with [Astro](https://astro.build) on the [AstroWind](https://github.com/arthelokyo/astrowind) template (MIT, see `LICENSE.md`).
 
